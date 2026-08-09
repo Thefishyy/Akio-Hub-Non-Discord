@@ -1,2 +1,5 @@
 # AkioHubNonDiscord
 This is akio hub but you didn't get it from discord, GET IT FROM THE DAMN DISCORD
+Any uploads of this script that aren't made by me will be taken down as soon as possible, and will be reported. Not even if you give credit.
+
+|WE DO NOT ENCOURAGE EXPLOITING IN ANY WAY. ANY ACCOUNT TERMINATION, HARDWARE DAMAGES, OR ACCOUNTS HACKED ARE NOT OUR FAULT. WE ARE A SAFE SOURCE, DO NOT TRUST ANYONE THAT CLAIMS TO HAVE THE SOURCE CODE, FOR THEY ARE WRONG AND ARE TRYING TO STEAL YOUR INFORMATION OR ARE TRYING TO HACK YOU. THANKYOU FOR UNDERSTANDING|
